@@ -1,6 +1,10 @@
 # RedVector
 **Adversary Intelligence Lab** — an educational red/purple-team simulation by Aayushi Singh.
 
+[![Release](https://img.shields.io/github/v/release/Aayushisingh001/RedVector?color=orange)](https://github.com/Aayushisingh001/RedVector/releases/latest)
+[![Tests](https://github.com/Aayushisingh001/RedVector/actions/workflows/test.yml/badge.svg)](https://github.com/Aayushisingh001/RedVector/actions/workflows/test.yml)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://aayushisingh001.github.io/RedVector/)
 Open `index.html` in a browser. No installation, account, server or network scan required. For GitHub Pages, upload the contents to a repository, then enable Pages from main / root.
 
 ## Features
